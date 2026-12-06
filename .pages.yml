@@ -50,7 +50,7 @@ content:
         list:
           collapsible:
             collapsed: true
-          summary: "#{index} — {fields.type}"
+            summary: "#{index} — {fields.type}"
         required: true
         blockKey: type
         blocks:
@@ -447,7 +447,7 @@ content:
                         options:
                           media: our_team_files
 
-                  - name: Google Scholar
+                  - name: GoogleScholar
                     label: Google Scholar
                     fields:
                       - name: link
@@ -471,7 +471,7 @@ content:
                         type: string
                         required: true
                   
-                  - name: Personal Website
+                  - name: PersonalWebsite
                     label: Personal Website
                     fields:
                       - name: link
@@ -487,7 +487,7 @@ content:
                         type: string
                         required: true
 
-                  - name: Research Gate
+                  - name: ResearchGate
                     label: Research Gate
                     fields:
                       - name: link

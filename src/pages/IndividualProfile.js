@@ -39,10 +39,15 @@ const findProfileById = (id) => {
 
 function typeOfLink(type, link) {
 
+    const linkType = {
+        GoogleScholar: 'Google Scholar',
+        PersonalWebsite: 'Personal Website',
+        ResearchGate: 'Research Gate',
+    }[type] || type;
     let iconFA;
     let iconLink = link;
 
-    switch (type) {
+    switch (linkType) {
         case 'Email':
             iconLink = link.startsWith('mailto:') ? link : `mailto:${link}`;
             iconFA = faEnvelope;
@@ -72,8 +77,8 @@ function typeOfLink(type, link) {
     }
 
     return (
-        <a href={iconLink} target='_blank' data-tooltip={type} rel='noreferrer'>
-            <FontAwesomeIcon icon={iconFA} /> {type}
+        <a href={iconLink} target='_blank' data-tooltip={linkType} rel='noreferrer'>
+            <FontAwesomeIcon icon={iconFA} /> {linkType}
         </a>
     )
 }
