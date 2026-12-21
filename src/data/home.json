@@ -1,24 +1,20 @@
 {
   "homePageMedia": [
     {
-      "type": "image",
-      "src": "/home_page_media/Researchers and robot in autumn fields.jpg"
+      "src": "/home_page_media/Researchers and robot in autumn fields.jpg",
+      "type": "image"
     },
     {
-      "type": "image",
-      "src": "/home_page_media/Ilyas-dinner.jpg"
+      "src": "/home_page_media/Ilyas-dinner.jpg",
+      "type": "image"
     },
     {
-      "type": "image",
-      "src": "/public/home_page_media/home2.jpeg"
+      "src": "/home_page_media/ua_gp_fblmpc_linkedin.mp4",
+      "type": "video"
     },
     {
-      "type": "video",
-      "src": "/public/home_page_media/home5.mp4"
-    },
-    {
-      "type": "video",
-      "src": "/home_page_media/BARK-CBC.mp4"
+      "src": "/home_page_media/BARK-CBC.mp4",
+      "type": "video"
     }
   ],
   "homePageSubtitle": "Our long-term vision is to advance trustworthy long-term autonomy in mobile robotics, enabling robots to operate safely, efficiently, and adaptively in dynamic, uncertain, and previously unexplored environments, while bridging theoretical innovations and reliable real-world deployment.",
