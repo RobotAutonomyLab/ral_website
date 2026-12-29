@@ -97,6 +97,12 @@
       "newsDate": "October 22, 2026",
       "newsPic": "/news_images/Autonomous rover towing radar across prairie.png",
       "newsData": "Dr. Wang has received a Small Research Equipment Grant (SREF) for “NOGGIN 500 GPR for Robotic Soil-Moisture and Arctic Subsurface Sensing.” Together with the previously awarded UCRP grant, this funding will enable the purchase and integration of a ground-penetrating radar system for autonomous soil-moisture mapping. The equipment will support interdisciplinary collaboration between field robotics and soil science and will also support Arctic subsurface sensing."
+    },
+    {
+      "newsTitle": "RAL’s First Paper Published in IEEE T-FR",
+      "newsDate": "December 26, 2026",
+      "newsPic": "/news_images/ral-first-paper-tfr-2026.jpg",
+      "newsData": "We’re excited to share RAL’s [first paper](https://ieeexplore.ieee.org/document/11863581), now published in IEEE Transactions on Field Robotics! Led by Ilyas Dawoodjee with Wenjie Zhou, Jiayu Li, and Dr. Wang, the work combines uncertainty-aware prediction, adaptive speed, and corrective steering for robot path following on snow and ice. Outdoor tests showed up to 66.7% lower peak lateral tracking error with speed adaptation versus constant-speed operation at comparable average commanded speeds. We thank UM, Research Manitoba, and NSERC for their support. [Project page](https://ua-gp-fblmpc.github.io/) · [LinkedIn announcement](https://www.linkedin.com/posts/jwangjie_fieldrobotics-modelpredictivecontrol-robotautonomylab-ugcPost-7542605448655556609-mLyR/)."
     }
   ]
 }
