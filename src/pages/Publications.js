@@ -180,6 +180,7 @@ function Publications() {
                                                     </h4>
 
                                                     <p>
+                                                        {paper.status === 'Under Review' && <span>Submitted to </span>}
                                                         {paper.journal && <span className="journal">{paper.journal}</span>}
 
                                                         {paper.volume && (
@@ -206,6 +207,13 @@ function Publications() {
                                                             </>
                                                         )}
                                                     </p>
+
+                                                    {(paper.status || paper.publicationType) && (
+                                                        <p className="publication-meta">
+                                                            {paper.status && <span className={`publication-status ${paper.status === 'Under Review' ? 'is-review' : ''}`}>{paper.status}</span>}
+                                                            {paper.publicationType && <span className="publication-type">{paper.publicationType}</span>}
+                                                        </p>
+                                                    )}
 
                                                     {(paper.authors ?? []).length > 0 && (
                                                         <span className="caption">

@@ -562,6 +562,29 @@ content:
                     type: string
                     required: false
 
+                  - name: id
+                    label: Publication Page ID
+                    type: string
+                    required: false
+                    description: Keep this ID unchanged to preserve existing paper links.
+
+                  - name: status
+                    label: Publication Status
+                    type: select
+                    required: false
+                    options:
+                      values: [Published, Early Access, Under Review]
+
+                  - name: publicationType
+                    label: Paper Type
+                    type: string
+                    required: false
+
+                  - name: summary
+                    label: Research Overview (optional)
+                    type: text
+                    required: false
+
                   - name: volume
                     label: Volume
                     type: string
@@ -619,6 +642,14 @@ content:
                         fields:
                           - name: url
                             label: URL
+                            type: string
+                            required: true
+
+                      - name: Project
+                        label: Project Page
+                        fields:
+                          - name: url
+                            label: Project URL
                             type: string
                             required: true
 

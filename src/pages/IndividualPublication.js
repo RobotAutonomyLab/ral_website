@@ -114,7 +114,7 @@ const findPublicationById = (id) => {
     return null;
 };
 
-const getWordsPerMinute = (title, keyword, abstract) => {
+const getWordsPerMinute = (title = '', keyword = [], abstract = '') => {
     let title_word_count = title.split(' ').length;
     let keyword_word_count = keyword.length;
     let abstract_word_count = abstract.split(' ').length;
@@ -129,7 +129,7 @@ const getWordsPerMinute = (title, keyword, abstract) => {
 (publications_data.publications || []).forEach((section) => {
     (section.years || []).forEach((yearBlock) => {
         (yearBlock.papers || []).forEach((pub) => {
-            const readingTime = getWordsPerMinute(pub.title, pub.keywords, pub.abstract);
+            const readingTime = getWordsPerMinute(pub.title, pub.keywords, pub.summary || pub.abstract);
             pub.minRead = `${readingTime}-min read`;
         });
     });
@@ -173,6 +173,9 @@ function IndividualPublication() {
             <div className="IndividualPublication container">
                 <div className="IndividualPublication section">
                     <h3>{publication.title}</h3>
+                    {publication.status && (
+                        <p><span className={`publication-status ${publication.status === 'Under Review' ? 'is-review' : ''}`}>{publication.status}</span></p>
+                    )}
                     <span className="caption">
                         {publication.authors.map((author, index) => (
                             author.link ? (
@@ -233,19 +236,19 @@ function IndividualPublication() {
                     </div>
                 </div>
 
-                <div className="IndividualPublication section">
+                {publication.highlights.length > 0 && <div className="IndividualPublication section">
                     <h4>Paper Highlights</h4>
                     <ul>
                         {publication.highlights.map((highlight, index) => (
                             <p key={index}>{highlight}</p>
                         ))}
                     </ul>
-                </div>
+                </div>}
 
-                <div className="IndividualPublication section">
-                    <h4>Abstract</h4>
-                    <p>{publication.abstract}</p>
-                </div>
+                {(publication.summary || publication.abstract) && <div className="IndividualPublication section">
+                    <h4>{publication.summary ? 'Overview' : 'Abstract'}</h4>
+                    <p>{publication.summary || publication.abstract}</p>
+                </div>}
             </div>
             <CitationPopup isOpen={isPopupOpen} onClose={closePopup} citation={selectedCitation} citation_link={selectedCitationLink} />
             <Footer />
