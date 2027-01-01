@@ -9,6 +9,7 @@ import rehypeRaw from 'rehype-raw'
 
 import NavBar from '../components/NavBar';
 import Footer from '../components/Footer';
+import ResourceLink from '../components/ResourceLink';
 import MarkdownLink from '../components/HandleMarkdownLinks'
 
 import publications_data from '../data/publications.json';
@@ -250,14 +251,12 @@ function Publications() {
                                                                         {link.type}
                                                                     </a>
                                                                 ) : (
-                                                                    <a
+                                                                    <ResourceLink
                                                                         href={link.url}
                                                                         key={`${link.type}-${index}`}
-                                                                        target="_blank"
-                                                                        rel="noreferrer"
                                                                     >
                                                                         {link.type}
-                                                                    </a>
+                                                                    </ResourceLink>
                                                                 )
                                                             )}
                                                             {paper.citation && (

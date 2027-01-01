@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
 
 import NavBar from '../components/NavBar';
 import Footer from '../components/Footer';
+import ResourceLink from '../components/ResourceLink';
 import publications_data from '../data/publications.json';
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
@@ -210,9 +211,9 @@ function IndividualPublication() {
                                     {link.type}
                                 </a>
                             ) : (
-                                <a href={link.url} key={index} target="_blank" rel="noreferrer">
+                                <ResourceLink href={link.url} key={index}>
                                     {link.type}
-                                </a>
+                                </ResourceLink>
                             )
                         )}
                         {publication.citation && (

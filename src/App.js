@@ -3,6 +3,7 @@ import './App.scss';
 import React, { useEffect } from 'react';
 import Home from './pages/Home';
 import Research from './pages/Research';
+import UaGpFblmpc from './pages/UaGpFblmpc';
 import Robots from './pages/Robots';
 import Publications from './pages/Publications';
 import IndividualPublication from './pages/IndividualPublication';
@@ -30,6 +31,7 @@ function App() {
         <Routes>
           <Route index element={<Home />} />
           <Route path="/research" element={<Research />} />
+          <Route path="/research/ua-gp-fblmpc" element={<UaGpFblmpc />} />
           <Route path="/robots" element={<Robots />} />
           <Route path="/publications" element={<Publications />} />
           <Route path="/publications/:id" element={<IndividualPublication />} />

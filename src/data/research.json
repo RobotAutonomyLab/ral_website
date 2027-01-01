@@ -140,18 +140,18 @@
           "id": "snow-and-ice",
           "title": "Field Robotics on Snow and Ice",
           "subtitle": "Learning to navigate on low-traction terrain",
-          "description": "Our uncertainty-aware learning-based predictive controller is evaluated in snow-and-ice field trials. This work investigates reliable path following under changing traction and builds a foundation for robots operating in cold and remote environments.",
+          "description": "Our uncertainty-aware learning-based predictive controller improves field-robot path following on snow and ice, combining learned dynamics, adaptive speed, and command filtering. Published in IEEE Transactions on Field Robotics.",
           "image": "/research_page_media/applications/snow-and-ice.jpg",
           "imageAlt": "Aerial view of the lab’s snow-and-ice robot field-testing area in Manitoba.",
           "imageCaption": "Snow and ice field trials in Manitoba",
-          "status": "Manuscript under review",
+          "status": "Published · IEEE T-FR, 2026",
           "tags": [
             "Cold-region robotics",
             "Uncertainty-aware control",
             "Snow and ice"
           ],
-          "url": "https://ua-gp-fblmpc.github.io/",
-          "videoUrl": "https://ua-gp-fblmpc.github.io/#video"
+          "url": "#/research/ua-gp-fblmpc",
+          "videoUrl": "#/research/ua-gp-fblmpc?section=video"
         }
       ],
       "highlight": {

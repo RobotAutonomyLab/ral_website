@@ -3,6 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faSeedling, faUniversalAccess, faSnowflake } from '@fortawesome/free-solid-svg-icons'
 import NavBar from '../components/NavBar'
 import Footer from '../components/Footer'
+import ResourceLink from '../components/ResourceLink'
 import researchData from '../data/research.json'
 import './Research.scss'
 
@@ -18,7 +19,7 @@ function ProjectCard({ project, wide }) {
     return (
         <article className={`project-card${wide ? ' project-card-wide' : ''}`}>
             <div className="project-visual">
-                {project.url ? <ExternalLink href={project.url} aria-label={`Visit ${project.title} project page`}>{illustration}</ExternalLink> : illustration}
+                {project.url ? <ResourceLink href={project.url} aria-label={`Visit ${project.title} project page`}>{illustration}</ResourceLink> : illustration}
                 {project.imageCaption && <p className="project-image-caption">{project.imageCaption}</p>}
             </div>
             <div className="project-copy">
@@ -30,8 +31,8 @@ function ProjectCard({ project, wide }) {
                 <p className="project-description">{project.description}</p>
                 {project.tags?.length > 0 && <ul className="project-tags" aria-label="Research topics">{project.tags.map(tag => <li key={tag}>{tag}</li>)}</ul>}
                 <div className="project-links">
-                    {project.url ? <ExternalLink className="research-link" href={project.url} aria-label={`${project.linkLabel || 'Project page'}: ${project.title}`}>{project.linkLabel || 'Project page'}</ExternalLink> : <span className="project-coming-soon">Project page coming soon</span>}
-                    {project.videoUrl && <ExternalLink className="research-video-link" href={project.videoUrl} aria-label={`Watch ${project.title} video`}>Watch video</ExternalLink>}
+                    {project.url ? <ResourceLink className="research-link" href={project.url} aria-label={`${project.linkLabel || 'Project page'}: ${project.title}`}>{project.linkLabel || 'Project page'}</ResourceLink> : <span className="project-coming-soon">Project page coming soon</span>}
+                    {project.videoUrl && <ResourceLink className="research-video-link" href={project.videoUrl} aria-label={`Watch ${project.title} video`}>Watch video</ResourceLink>}
                 </div>
             </div>
         </article>

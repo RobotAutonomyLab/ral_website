@@ -102,7 +102,7 @@
       "newsTitle": "RAL’s First Paper Published in IEEE T-FR",
       "newsDate": "December 26, 2026",
       "newsPic": "/news_images/ral-first-paper-tfr-2026.jpg",
-      "newsData": "We’re excited to share RAL’s [first paper](https://ieeexplore.ieee.org/document/11863581), now published in IEEE Transactions on Field Robotics! Led by Ilyas Dawoodjee with Wenjie Zhou, Jiayu Li, and Dr. Wang, the work combines uncertainty-aware prediction, adaptive speed, and corrective steering for robot path following on snow and ice. Outdoor tests showed up to 66.7% lower peak lateral tracking error with speed adaptation versus constant-speed operation at comparable average commanded speeds. We thank UM, Research Manitoba, and NSERC for their support. [Project page](https://ua-gp-fblmpc.github.io/) · [LinkedIn announcement](https://www.linkedin.com/posts/jwangjie_fieldrobotics-modelpredictivecontrol-robotautonomylab-ugcPost-7542605448655556609-mLyR/)."
+      "newsData": "We’re excited to share RAL’s [first paper](https://ieeexplore.ieee.org/document/11863581), now published in IEEE Transactions on Field Robotics! Led by Ilyas Dawoodjee with Wenjie Zhou, Jiayu Li, and Dr. Wang, the work combines uncertainty-aware prediction, adaptive speed, and corrective steering for robot path following on snow and ice. Outdoor tests showed up to 66.7% lower peak lateral tracking error with speed adaptation versus constant-speed operation at comparable average commanded speeds. We thank UM, Research Manitoba, and NSERC for their support. [Project page](#/research/ua-gp-fblmpc) · [LinkedIn announcement](https://www.linkedin.com/posts/jwangjie_fieldrobotics-modelpredictivecontrol-robotautonomylab-ugcPost-7542605448655556609-mLyR/)."
     }
   ]
 }
