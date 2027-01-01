@@ -77,6 +77,19 @@ test('all figures, result tables, and controlled videos remain available', () =>
     expect(screen.getByText(/The external filter regulates/)).toHaveTextContent('not a robust physical safety guarantee');
 });
 
+test('every embedded project video is served from the lab website', () => {
+    renderProject();
+    const clips = [
+        ['Snow-and-ice field trials: project overview video', 'gp_fblmpc_field_video.mp4'],
+        ['Infinity and long paths with adaptive speed', 'exp2_paths.mp4'],
+        ['Teach-and-repeat on a taught path', 'exp3_path.mp4'],
+        ['Long-distance teach-and-repeat on a 176.08 metre route', 'exp3_long.mp4'],
+    ];
+    for (const [label, filename] of clips) {
+        expect(screen.getByLabelText(label)).toContainHTML(`<source src="/research_page_media/ua-gp-fblmpc/videos/${filename}" type="video/mp4">`);
+    }
+});
+
 test('citation copying reports success and provides a fallback when copying fails', async () => {
     renderProject();
     fireEvent.click(screen.getByRole('button', { name: 'Copy BibTeX' }));

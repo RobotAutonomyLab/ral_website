@@ -7,8 +7,8 @@ import Footer from '../components/Footer';
 import './UaGpFblmpc.scss';
 
 // Experimental data, captions, and figures were migrated from the original
-// ua-gp-fblmpc.github.io project (main, b45ca8d index.html). Videos retain their
-// original hosting; the paper's numbers and qualifications are preserved.
+// ua-gp-fblmpc.github.io project (main, b45ca8d index.html). Project videos and
+// figures are hosted locally; the paper's numbers and qualifications are preserved.
 const PROJECT_ROUTE = '/research/ua-gp-fblmpc';
 const TITLE = 'Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice';
 const BIBTEX = "@article{dawoodjee2026uncertainty,\n  author  = {Dawoodjee, Ilyas and Zhou, Wenjie and Li, Jiayu and Wang, Jie},\n  title   = {Uncertainty-Aware Learning-Based Model Predictive Control for\n             Field Robot Path Following on Snow and Ice},\n  journal = {IEEE Transactions on Field Robotics},\n  year    = {2026},\n  note    = {Early Access},\n  doi     = {10.1109/TFR.2026.3766845}\n}";
@@ -98,8 +98,8 @@ export default function UaGpFblmpc() {
 <section className="block" id="video">
   <div className="text"><p className="kicker">Watch the field trials</p><h2 tabIndex={-1}>From prediction to motion on snow and ice</h2><p>Outdoor experiments with the Scout Mini in Manitoba, including predefined paths and teach-and-repeat navigation.</p></div><div className="media">
     <video aria-label="Snow-and-ice field trials: project overview video" controls preload="metadata" poster="/research_page_media/ua-gp-fblmpc/poster_field_video.jpg?v=11" playsInline>
-      <source src="https://ua-gp-fblmpc.github.io/static/videos/gp_fblmpc_field_video.mp4?v=11" type="video/mp4" />
-      Your browser does not support embedded video. <a href="https://ua-gp-fblmpc.github.io/static/videos/gp_fblmpc_field_video.mp4?v=11">Open the field-trials video</a>.
+      <source src="/research_page_media/ua-gp-fblmpc/videos/gp_fblmpc_field_video.mp4" type="video/mp4" />
+      Your browser does not support embedded video. <a href="/research_page_media/ua-gp-fblmpc/videos/gp_fblmpc_field_video.mp4">Open the field-trials video</a>.
     </video>
   </div>
 </section>
@@ -178,7 +178,7 @@ export default function UaGpFblmpc() {
   </div>
   <div className="row one">
     <div className="clip auto">
-      <video className="loop" aria-label="Infinity and long paths with adaptive speed" controls muted loop playsInline preload="none" poster="/research_page_media/ua-gp-fblmpc/poster_exp2_paths.jpg"><source src="https://ua-gp-fblmpc.github.io/static/videos/exp2_paths.mp4" type="video/mp4" /></video>
+      <video className="loop" aria-label="Infinity and long paths with adaptive speed" controls muted loop playsInline preload="none" poster="/research_page_media/ua-gp-fblmpc/poster_exp2_paths.jpg"><source src="/research_page_media/ua-gp-fblmpc/videos/exp2_paths.mp4" type="video/mp4" /></video>
       <h3>Infinity and long paths with the speed adjuster</h3>
       <p>Aerial footage with the route colored by robot speed. The robot slows down in the turns and speeds up on the straight sections. Playback is 2.5&times; (left) and 4&times; (right).</p>
     </div>
@@ -227,12 +227,12 @@ export default function UaGpFblmpc() {
   </div>
   <div className="row two">
     <div className="clip">
-      <video className="loop" aria-label="Teach-and-repeat on a taught path" controls muted loop playsInline preload="none" poster="/research_page_media/ua-gp-fblmpc/poster_exp3_path.jpg"><source src="https://ua-gp-fblmpc.github.io/static/videos/exp3_path.mp4" type="video/mp4" /></video>
+      <video className="loop" aria-label="Teach-and-repeat on a taught path" controls muted loop playsInline preload="none" poster="/research_page_media/ua-gp-fblmpc/poster_exp3_path.jpg"><source src="/research_page_media/ua-gp-fblmpc/videos/exp3_path.mp4" type="video/mp4" /></video>
       <h3>Teach-and-repeat on a taught path</h3>
       <p>Aerial footage of a slower run on a taught path, played at 8&times; speed.</p>
     </div>
     <div className="clip">
-      <video className="loop" aria-label="Long-distance teach-and-repeat on a 176.08 metre route" controls muted loop playsInline preload="none" poster="/research_page_media/ua-gp-fblmpc/poster_exp3_long.jpg"><source src="https://ua-gp-fblmpc.github.io/static/videos/exp3_long.mp4" type="video/mp4" /></video>
+      <video className="loop" aria-label="Long-distance teach-and-repeat on a 176.08 metre route" controls muted loop playsInline preload="none" poster="/research_page_media/ua-gp-fblmpc/poster_exp3_long.jpg"><source src="/research_page_media/ua-gp-fblmpc/videos/exp3_long.mp4" type="video/mp4" /></video>
       <h3>176.08&nbsp;m route</h3>
       <p>Aerial view with the route colored by speed, tracking errors and the view from the robot, played at 11&times; speed.</p>
     </div>
